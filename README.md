@@ -8,6 +8,8 @@ The platform allows users to search weather conditions for cities worldwide, vie
 
 ---
 
+<img width="1882" height="977" alt="Image" src="https://github.com/user-attachments/assets/cc7566c6-646d-4cb4-8b55-2ae017406ab4" />
+
 ## 🌟 Features
 
 ### 🔍 Smart Weather Search
